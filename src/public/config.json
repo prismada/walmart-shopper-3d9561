@@ -1,0 +1,8 @@
+{
+  "name": "Walmart Shopping Assistant",
+  "tagline": "Find and compare products on Walmart.com",
+  "example": "Find the best deal on wireless headphones under $50",
+  "buttonText": "Search",
+  "workingText": "Searching...",
+  "statusText": "Walmart Shopping Assistant is working..."
+}
